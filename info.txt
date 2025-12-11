@@ -1,0 +1,11 @@
+the project resides inside the folder of the java folder inside monchall repooo
+
+it consists of many classes one is the challenge class(Challenge.java)
+this consists of the list of challenges of the user
+
+the other class is the challenged controller(Challengedcontroller.java)
+this class consists of methods about challenges and to manages them
+
+
+the other class is monchallapplication(monchallapplication.java),
+ this class consists of the main main method and which is responsible for the exceution of programs
