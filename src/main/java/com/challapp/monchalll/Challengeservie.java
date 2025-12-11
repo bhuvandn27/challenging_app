@@ -50,7 +50,8 @@ public class Challengeservie {
                 if(challenge.getMonth().equals(id )) // for every challenge object we will get a id and comparing with the id we have recieved
                 {
                     challenge.setMonth(updatedChallenge.getMonth());
-                    challenge.setDescription(updatedChallenge.getDescription());
+                    challenge.setDescription
+                    (updatedChallenge.getDescription());
 
                     return true;
                     }
